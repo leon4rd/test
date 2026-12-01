@@ -1,1 +1,1 @@
-## This furniture store keeps emailing me, all I wanted was one night stand!
+## What kind of dinosaur loves to sleep? A stega-snore-us.
