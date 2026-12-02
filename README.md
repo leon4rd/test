@@ -1,1 +1,1 @@
-## What kind of dinosaur loves to sleep? A stega-snore-us.
+## I went to the doctor today and he told me I had type A blood but it was a type O.
