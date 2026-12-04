@@ -1,1 +1,1 @@
-## What's orange and sounds like a parrot? A Carrot.
+## What did the shy pebble wish for? That she was a little boulder.
