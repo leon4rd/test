@@ -1,1 +1,1 @@
-## Why does Superman get invited to dinners? Because he is a Supperhero.
+## Why does Waldo only wear stripes? Because he doesn't want to be spotted.
