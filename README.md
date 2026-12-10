@@ -1,1 +1,1 @@
-## Why does Superman get invited to dinners? Because he is a Supperhero.
+## What do you get when you cross a snowman with a vampire? Frostbite.
