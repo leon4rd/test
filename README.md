@@ -1,1 +1,1 @@
-## How does Darth Vader like his toast? On the dark side.
+## Why didn’t the orange win the race? It ran out of juice.
