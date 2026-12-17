@@ -1,1 +1,1 @@
-## Dad died because he couldn't remember his blood type. I will never forget his last words. Be positive.
+## How do you fix a damaged jack-o-lantern? You use a pumpkin patch.
