@@ -1,1 +1,1 @@
-## Why do cows not have toes? They lactose!
+## Egyptians claimed to invent the guitar, but they were such lyres.﻿
