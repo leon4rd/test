@@ -1,1 +1,1 @@
-## Egyptians claimed to invent the guitar, but they were such lyres.﻿
+## Did you hear about the guy whose whole left side was cut off? He's all right now.
