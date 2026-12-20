@@ -1,1 +1,1 @@
-## A cannibal is someone who is fed up with people.
+## Why do choirs keep buckets handy? So they can carry their tune
