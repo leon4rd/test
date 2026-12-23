@@ -1,1 +1,1 @@
-## What did the dog say to the two trees? Bark bark.
+## What's black and white and read all over? The newspaper.
