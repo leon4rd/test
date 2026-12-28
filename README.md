@@ -1,1 +1,1 @@
-## What's a ninja's favorite type of shoes? Sneakers!
+## "Dad, I'm hungry." Hello, Hungry. I'm Dad.
