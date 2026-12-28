@@ -1,1 +1,1 @@
-## What did Michael Jackson name his denim store?    Billy Jeans!
+## What's a ninja's favorite type of shoes? Sneakers!
