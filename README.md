@@ -1,1 +1,1 @@
-## Why don't eggs tell jokes? They'd crack each other up
+## No matter how kind you are, German children are kinder.
