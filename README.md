@@ -1,1 +1,1 @@
-## I decided to sell my Hoover… well it was just collecting dust.
+## What did the father tomato say to the baby tomato whilst on a family walk? Ketchup.
