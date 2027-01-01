@@ -1,1 +1,1 @@
-## This morning I was wondering where the sun was, but then it dawned on me.
+## "Why do seagulls fly over the ocean?" "Because if they flew over the bay, we'd call them bagels."
